@@ -1,0 +1,21 @@
+{
+  "name": "우리집 요리노트",
+  "short_name": "요리노트",
+  "description": "유튜브로 찾은 요리 아이디어를 모으고, 사진·글·음성·영상·손글씨로 레시피를 기록하고, 만들어 본 후기까지 남기는 요리 노트",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff6f3",
+  "theme_color": "#f07f98",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {"title": "title", "text": "text", "url": "url"}
+  }
+}
